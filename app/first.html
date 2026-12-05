@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Nyemoon — Spatial UI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body id="topo">
+    <!-- Canvas Atmosférico com Orbes de Luz Difusa -->
+    <div class="ambient-canvas" aria-hidden="true">
+        <div class="ambient-orb orb-indigo"></div>
+        <div class="ambient-orb orb-magenta"></div>
+        <div class="ambient-orb orb-peach"></div>
+    </div>
+
+    <!-- Dynamic Island Navbar -->
+    <nav class="navbar glass-3d" aria-label="Navegação principal">
+        <a href="#topo" class="navbar-brand">NYEMOON<span>.</span></a>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navbar-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="navbar-menu" id="navbar-menu">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#especialidades">Especialidades</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#alem-do-codigo">Criativo</a></li>
+            <li><a href="#contatos" class="nav-cta">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <!-- 1. Hero Section: Abertura Livre e Espacial (sem card envoltório) -->
+        <section class="hero-spatial reveal-3d is-visible">
+            <span class="hero-status"><span class="status-dot"></span>Available for AI &amp; Web Engineering</span>
+            <h1 >Nice to meet you, I'm</h1>
+
+            <div class="div-pulsando" aria-label="Nyemoon">
+                <div class="azule tile-3d">N</div>
+                <div class="azule_two tile-3d">y</div>
+                <div class="azule tile-3d">e</div>
+                <div class="azule_two tile-3d">m</div>
+                <div class="azule tile-3d">o</div>
+                <div class="azule_two tile-3d">o</div>
+                <div class="azule tile-3d">n</div>
+            </div>
+
+            <a href="#sobre" class="scroll-hint" aria-label="Rolar para Sobre">
+                <span>Explorar</span>
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </section>
+
+        <!-- 2. Seção Sobre: Composição Editorial Assimétrica (sem card externo) -->
+        <section class="section-sobre reveal-3d" id="sobre">
+            <div class="sobre-visual">
+                <div class="foto-frame">
+                    <img class="foto" src="/images/foto.jpeg" alt="Foto de Nyemoon">
+                </div>
+            </div>
+            <div class="sobre-conteudo">
+                <span class="section-eyebrow">01 / Perfil</span>
+                <h2 class="section-titulo">Quem é Nyemoon?</h2>
+                <p class="p sobre-texto">
+                    Técnica em Desenvolvimento de Sistemas pelo <span class="inline-highlight">IFAL</span>, software engineer com foco em <span class="inline-highlight">IA aplicada</span> e deploy de aplicações na <span class="inline-highlight">Oracle Cloud</span>.
+                </p>
+                <p class="p sobre-texto">
+                    Na área de Inteligência Artificial, trabalho com engenharia de prompt, fine-tuning e deploy de modelos de LLMs, além de criar aplicações com IA integrada para resolver problemas reais.
+                </p>
+            </div>
+            <div class="specular-guide" aria-hidden="true"></div>
+        </section>
+
+        <!-- 3. Seção Especialidades: Órbita Circular 3D de Tecnologias -->
+        <section class="section-especialidades reveal-3d" id="especialidades">
+            <div class="section-header section-header-center">
+                <span class="section-eyebrow">02 / Stack &amp; Domínio</span>
+                <h2 class="section-titulo">Nyemoon Speciality's</h2>
+                <p class="p orbit-hint">Clique em qualquer caixa 3D para rotacionar a órbita e explorar os detalhes</p>
+            </div>
+
+            <div class="stack-orbit-wrapper">
+                <div class="stack-orbit-stage">
+                    <div class="stack-orbit-axis" aria-hidden="true"></div>
+                    <div class="stack-orbit-ring" id="stack-orbit-ring" style="--orbit-angle: 0;">
+                        <button type="button" class="stack-cube-node is-active" style="--i: 0;" data-index="0" aria-label="Python e Automação">
+                            <span class="cube-3d">
+                                <span class="cube-face cube-front">
+                                    <i class="fa-brands fa-python"></i>
+                                    <span>Python</span>
+                                </span>
+                                <span class="cube-face cube-back"></span>
+                                <span class="cube-face cube-right"></span>
+                                <span class="cube-face cube-left"></span>
+                                <span class="cube-face cube-top"></span>
+                                <span class="cube-face cube-bottom"></span>
+                            </span>
+                        </button>
+
+                        <button type="button" class="stack-cube-node" style="--i: 1;" data-index="1" aria-label="IA e LLMs">
+                            <span class="cube-3d">
+                                <span class="cube-face cube-front">
+                                    <i class="fa-solid fa-brain"></i>
+                                    <span>IA &amp; LLMs</span>
+                                </span>
+                                <span class="cube-face cube-back"></span>
+                                <span class="cube-face cube-right"></span>
+                                <span class="cube-face cube-left"></span>
+                                <span class="cube-face cube-top"></span>
+                                <span class="cube-face cube-bottom"></span>
+                            </span>
+                        </button>
+
+                        <button type="button" class="stack-cube-node" style="--i: 2;" data-index="2" aria-label="Desenvolvimento Web">
+                            <span class="cube-3d">
+                                <span class="cube-face cube-front">
+                                    <i class="fa-brands fa-react"></i>
+                                    <span>Web &amp; UI</span>
+                                </span>
+                                <span class="cube-face cube-back"></span>
+                                <span class="cube-face cube-right"></span>
+                                <span class="cube-face cube-left"></span>
+                                <span class="cube-face cube-top"></span>
+                                <span class="cube-face cube-bottom"></span>
+                            </span>
+                        </button>
+
+                        <button type="button" class="stack-cube-node" style="--i: 3;" data-index="3" aria-label="Dados e Machine Learning">
+                            <span class="cube-3d">
+                                <span class="cube-face cube-front">
+                                    <i class="fa-solid fa-chart-line"></i>
+                                    <span>Dados &amp; ML</span>
+                                </span>
+                                <span class="cube-face cube-back"></span>
+                                <span class="cube-face cube-right"></span>
+                                <span class="cube-face cube-left"></span>
+                                <span class="cube-face cube-top"></span>
+                                <span class="cube-face cube-bottom"></span>
+                            </span>
+                        </button>
+
+                        <button type="button" class="stack-cube-node" style="--i: 4;" data-index="4" aria-label="Oracle Cloud e Deploy">
+                            <span class="cube-3d">
+                                <span class="cube-face cube-front">
+                                    <i class="fa-solid fa-cloud"></i>
+                                    <span>Cloud</span>
+                                </span>
+                                <span class="cube-face cube-back"></span>
+                                <span class="cube-face cube-right"></span>
+                                <span class="cube-face cube-left"></span>
+                                <span class="cube-face cube-top"></span>
+                                <span class="cube-face cube-bottom"></span>
+                            </span>
+                        </button>
+
+                        <button type="button" class="stack-cube-node" style="--i: 5;" data-index="5" aria-label="Back-end e Ferramentas">
+                            <span class="cube-3d">
+                                <span class="cube-face cube-front">
+                                    <i class="fa-solid fa-terminal"></i>
+                                    <span>Dev &amp; Ops</span>
+                                </span>
+                                <span class="cube-face cube-back"></span>
+                                <span class="cube-face cube-right"></span>
+                                <span class="cube-face cube-left"></span>
+                                <span class="cube-face cube-top"></span>
+                                <span class="cube-face cube-bottom"></span>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Textos exibidos embaixo das caixas 3D -->
+                <div class="stack-detail-panel glass-3d" id="stack-detail-panel" aria-live="polite">
+                    <div class="stack-detail-header">
+                        <span class="stack-detail-index" id="stack-detail-index">01 / 06</span>
+                        <h3 class="spec-titulo" id="stack-detail-title">Python &amp; Automação</h3>
+                    </div>
+                    <p class="p" id="stack-detail-desc">Desenvolvimento de scripts inteligentes de automação, ferramentas CLI/web e rotinas de tratamento de dados com foco em produtividade e confiabilidade.</p>
+                    <div class="stack-pills" id="stack-detail-pills">
+                        <span class="stack-tag">Python</span>
+                        <span class="stack-tag">CLI</span>
+                        <span class="stack-tag">Automação</span>
+                        <span class="stack-tag">Testes Automatizados</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Seção Projetos: Palco Amplo Full-Bleed (sem card externo) -->
+        <section class="section-projetos reveal-3d" id="projetos">
+            <div class="section-header section-header-center">
+                <span class="section-eyebrow">03 / Portfólio</span>
+                <h2 class="section-titulo">Projetos</h2>
+            </div>
+
+            <div class="carousel-3d" aria-roledescription="carrossel" aria-label="Carrossel de projetos" tabindex="0">
+                <button class="carousel-btn prev" type="button" aria-label="Projeto anterior">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <div class="carousel-stage">
+                    <article class="projeto glass-3d projeto1 is-active" data-index="0">
+                        <div class="projeto-top">
+                            <span class="projeto-badge">01 / 03</span>
+                            <span class="projeto-hint">CI/CD • 66 testes</span>
+                        </div>
+                        <h5>Validador e Padronizador de Planilhas para Power BI</h5>
+                        <h6>Descrição</h6>
+                        <p class="p">Ferramenta CLI e web para validação de planilhas (CSV/Excel) antes da importação, detectando inconsistências e gerando relatórios em Markdown/PDF e bases tratadas.</p>
+                        <div class="stack-pills">
+                            <span class="stack-tag">Python</span>
+                            <span class="stack-tag">CLI / Web</span>
+                            <span class="stack-tag">GitHub Actions</span>
+                        </div>
+                        <a href="https://github.com/Nyemoon/Data_Pipeline_Validator" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </article>
+
+                    <article class="projeto glass-3d projeto2 is-next" data-index="1">
+                        <div class="projeto-top">
+                            <span class="projeto-badge">02 / 03</span>
+                            <span class="projeto-hint">124 testes • Privacy-first</span>
+                        </div>
+                        <h5>May – Agente de IA para Análise de Dados</h5>
+                        <h6>Descrição</h6>
+                        <p class="p">Agente inteligente com function calling para consultas em documentos e planilhas, realizando cálculos via código e exportando relatórios interativos (HTML/PDF).</p>
+                        <div class="stack-pills">
+                            <span class="stack-tag">LLMs</span>
+                            <span class="stack-tag">Function Calling</span>
+                            <span class="stack-tag">CI/CD</span>
+                        </div>
+                        <a href="https://github.com/Nyemoon/May" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </article>
+
+                    <article class="projeto glass-3d projeto3 is-prev" data-index="2">
+                        <div class="projeto-top">
+                            <span class="projeto-badge">03 / 03</span>
+                            <span class="projeto-hint">Kalah &amp; Oware</span>
+                        </div>
+                        <h5>Kanay Oware — Jogo Interativo de Mancala</h5>
+                        <h6>Descrição</h6>
+                        <p class="p">Aplicação web com React 18, Vite, CSS3 avançado. Duas variantes de jogo (Kalah e Oware) com lógica complexa, interface responsiva e tema dark com glassmorphism.</p>
+                        <div class="stack-pills">
+                            <span class="stack-tag">React 18</span>
+                            <span class="stack-tag">Vite</span>
+                            <span class="stack-tag">CSS3</span>
+                        </div>
+                        <a href="https://github.com/Nyemoon/Kanay_Oware" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </article>
+                </div>
+
+                <button class="carousel-btn next" type="button" aria-label="Próximo projeto">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="carousel-dots" role="tablist" aria-label="Selecionar projeto">
+                <button class="dot is-active" type="button" aria-label="Projeto 1" data-slide="0"></button>
+                <button class="dot" type="button" aria-label="Projeto 2" data-slide="1"></button>
+                <button class="dot" type="button" aria-label="Projeto 3" data-slide="2"></button>
+            </div>
+        </section>
+
+        <!-- 5. Seção Além da Programação: Arte, Hobbies & TikTok -->
+        <section class="section-criativo reveal-3d" id="alem-do-codigo">
+            <div class="section-header liquid-drift" data-speed="0.92">
+                <span class="section-eyebrow">04 / Lado Criativo</span>
+                <h2 class="section-titulo">Além da Programação</h2>
+                <p class="p criativo-manifesto">
+                    Entre linhas de código e arquiteturas de IA, encontro equilíbrio na ilustração, na escrita e na observação do universo. Esse olhar artístico molda a sensibilidade visual e narrativa que levo para cada interface que construo.
+                </p>
+                <div class="hobby-pills" aria-label="Interesses e hobbies">
+                    <span class="hobby-tag">Ilustração</span>
+                    <span class="hobby-tag">Escrita</span>
+                    <span class="hobby-tag">Astronomia</span>
+                    <span class="hobby-tag">Design Visual</span>
+                </div>
+            </div>
+
+            <div class="creative-grid">
+                <div class="arts-gallery liquid-drift" data-speed="1.0">
+                    <figure class="art-card art-ratio-4x5 art-offset-up" data-title="Soney Sonic" data-meta="Ilustração Digital • 2026">
+                        <div class="art-media art-fallback-1">
+                            <img src="/images/arts/art1.jpeg" alt="Soney Sonic" loading="lazy" onerror="this.style.display='none'">
+                            <span class="art-placeholder-label"><i class="fa-regular fa-image"></i> /images/arts/arte-1.webp</span>
+                        </div>
+                        <figcaption class="art-caption">
+                            <strong>Soney Sonic</strong>
+                            <span> Desenho à lapis 6B • 2026</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="art-card art-ratio-1x1 art-offset-down" data-title="Tengen Uzui" data-meta="Desenho à lapis 2B e 6B • 2026">
+                        <div class="art-media art-fallback-2">
+                            <img src="/images/arts/art2.jpeg" alt="Tengen Uzui" loading="lazy" onerror="this.style.display='none'">
+                            <span class="art-placeholder-label"><i class="fa-regular fa-image"></i> /images/arts/arte-2.webp</span>
+                        </div>
+                        <figcaption class="art-caption">
+                            <strong>Tengen Uzui</strong>
+                            <span> Desenho à caneta • 2026</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="art-card art-ratio-4x5 art-offset-mid" data-title="Fragmentos de Luz" data-meta="Sketchbook • 2025">
+                        <div class="art-media art-fallback-3">
+                            <img src="/images/arts/art3.jpeg" alt="Fragmentos de Luz — Sketchbook" loading="lazy" onerror="this.style.display='none'">
+                            <span class="art-placeholder-label"><i class="fa-regular fa-image"></i> /images/arts/arte-3.webp</span>
+                        </div>
+                        <figcaption class="art-caption">
+                            <strong>Nyemoon Art</strong>
+                            <span>Projeto pessoal • 2026</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <aside class="tiktok-card liquid-drift" data-speed="1.08" aria-label="Destaque TikTok">
+                    <div class="tiktok-overlay"></div>
+                    <div class="tiktok-top">
+                        <span class="tiktok-badge"><i class="fa-brands fa-tiktok"></i></span>
+                        <span class="tiktok-tag">9:16 • Reels &amp; Shorts</span>
+                    </div>
+                    <div class="tiktok-bottom">
+                        <h3>Processo criativo, arte e bastidores</h3>
+                        <p class="p">Time-lapses de ilustração, experimentos visuais e rotina dev em vídeos curtos.</p>
+                        <a href="https://www.tiktok.com/@nyemoon_?_r=1&_t=ZS-9BXQcKyjxWH" class="tiktok-btn" aria-label="Abrir perfil no TikTok">
+                            <span>@nyemoon</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- 6. Seção Contatos: Encerramento Aberto com Dock Flutuante -->
+        <footer class="contatos-footer reveal-3d" id="contatos">
+            <span class="section-eyebrow">05 / Conexões</span>
+            <h2 class="section-titulo">Vamos construir algo incrível?</h2>
+            <p class="p contatos-sub">Me encontre por aqui:</p>
+            <div class="dock-container" role="navigation" aria-label="Redes e contatos">
+                <div class="info_contato" data-label="Instagram">
+                    <a href="https://www.instagram.com/_ketlyn17_lyn?knvt=bjR3eWUzenM4NGJi" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <div class="info_contato" data-label="GitHub">
+                    <a href="https://github.com/Nyemoon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="info_contato" data-label="LinkedIn">
+                    <a href="https://www.linkedin.com/in/ketlynbarbosalima/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <div class="info_contato" data-label="E-mail">
+                    <a href="#" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Lightbox Modal para Visualização Ampliada das Artes -->
+    <div class="art-lightbox" id="art-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+        <div class="lightbox-backdrop"></div>
+        <div class="lightbox-content glass-3d">
+            <button class="lightbox-close" type="button" aria-label="Fechar visualização">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img class="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <strong id="lightbox-title"></strong>
+                <span id="lightbox-meta"></span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        // Órbita Circular 3D de Stack & Domínio
+        const stackData = [
+            {
+                index: "01 / 06",
+                title: "Python & Automação",
+                desc: "Desenvolvimento de scripts inteligentes de automação, ferramentas CLI/web e rotinas de tratamento de dados com foco em produtividade e confiabilidade.",
+                tags: ["Python", "CLI", "Automação", "Testes Automatizados"]
+            },
+            {
+                index: "02 / 06",
+                title: "Inteligência Artificial & LLMs",
+                desc: "Engenharia de prompt, fine-tuning e deploy de modelos de LLMs, além de agentes inteligentes com function calling integrados a problemas reais.",
+                tags: ["LLMs", "Prompt Engineering", "Fine-Tuning", "Function Calling"]
+            },
+            {
+                index: "03 / 06",
+                title: "Desenvolvimento Web & UI",
+                desc: "Interfaces modernas, responsivas e espaciais com arquitetura de componentes reutilizáveis, CSS3 avançado e foco em experiência do usuário.",
+                tags: ["JavaScript", "TypeScript", "React", "Vue", "Vite", "HTML/CSS"]
+            },
+            {
+                index: "04 / 06",
+                title: "Dados & Machine Learning",
+                desc: "Manipulação, validação e análise exploratória de dados em planilhas e documentos, gerando relatórios interativos e bases tratadas.",
+                tags: ["Pandas", "NumPy", "Scikit-Learn", "Power BI"]
+            },
+            {
+                index: "05 / 06",
+                title: "Oracle Cloud & Deploy",
+                desc: "Provisionamento, configuração e deploy contínuo de aplicações web e serviços de IA em infraestrutura na nuvem.",
+                tags: ["Oracle Cloud", "Deploy", "CI/CD", "GitHub Actions"]
+            },
+            {
+                index: "06 / 06",
+                title: "Back-end & Ferramentas",
+                desc: "Noções de Django para back-end e domínio de fluxo completo de desenvolvimento, versionamento e experimentação colaborativa.",
+                tags: ["Django", "GitHub", "VS Code", "Antigravity", "Trello", "Google Colab"]
+            }
+        ];
+
+        const orbitRing = document.getElementById("stack-orbit-ring");
+        const cubeNodes = Array.from(document.querySelectorAll(".stack-cube-node"));
+        const detailPanel = document.getElementById("stack-detail-panel");
+        const detailIndex = document.getElementById("stack-detail-index");
+        const detailTitle = document.getElementById("stack-detail-title");
+        const detailDesc = document.getElementById("stack-detail-desc");
+        const detailPills = document.getElementById("stack-detail-pills");
+        let activeCubeIndex = 0;
+        let currentOrbitAngle = 0;
+
+        function selectStackCube(targetIndex) {
+            const total = cubeNodes.length;
+            const step = 360 / total;
+
+            // Calcula o menor giro angular pelo caminho mais curto no eixo circular
+            let delta = (targetIndex - activeCubeIndex) % total;
+            if (delta > total / 2) delta -= total;
+            if (delta < -total / 2) delta += total;
+            currentOrbitAngle -= delta * step;
+            activeCubeIndex = targetIndex;
+
+            orbitRing.style.setProperty("--orbit-angle", currentOrbitAngle);
+
+            cubeNodes.forEach((node, i) => {
+                const isSelected = i === targetIndex;
+                node.classList.toggle("is-active", isSelected);
+                if (isSelected) {
+                    node.classList.remove("is-spinning");
+                    void node.offsetWidth;
+                    node.classList.add("is-spinning");
+                }
+            });
+
+            const item = stackData[targetIndex];
+            detailPanel.classList.add("is-updating");
+            setTimeout(() => {
+                detailIndex.textContent = item.index;
+                detailTitle.textContent = item.title;
+                detailDesc.textContent = item.desc;
+                detailPills.innerHTML = item.tags.map((t) => `<span class="stack-tag">${t}</span>`).join("");
+                detailPanel.classList.remove("is-updating");
+            }, prefersReducedMotion ? 0 : 140);
+        }
+
+        cubeNodes.forEach((node) => {
+            node.addEventListener("click", () => {
+                selectStackCube(Number(node.dataset.index));
+            });
+        });
+
+        // Menu Mobile
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navbarMenu = document.querySelector(".navbar-menu");
+
+        menuToggle.addEventListener("click", () => {
+            const isOpen = navbarMenu.classList.toggle("is-open");
+            menuToggle.classList.toggle("is-open", isOpen);
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        navbarMenu.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+                navbarMenu.classList.remove("is-open");
+                menuToggle.classList.remove("is-open");
+                menuToggle.setAttribute("aria-expanded", "false");
+            });
+        });
+
+        // Dynamic Island Navbar (scroll > 40px)
+        const navbar = document.querySelector(".navbar");
+        const handleScroll = () => {
+            navbar.classList.toggle("is-scrolled", window.scrollY > 40);
+        };
+        window.addEventListener("scroll", handleScroll, { passive: true });
+        handleScroll();
+
+        // Coreografia de Transições 60FPS (5 Atos vinculados ao Scroll)
+        const revealItems = document.querySelectorAll(".reveal-3d");
+        const heroSection = document.querySelector(".hero-spatial");
+        const heroTitle = heroSection.querySelector("h1");
+        const heroTiles = heroSection.querySelector(".div-pulsando");
+        const sobreSection = document.getElementById("sobre");
+        const specularGuide = sobreSection.querySelector(".specular-guide");
+        const espSection = document.getElementById("especialidades");
+        const stackOrbitStage = espSection.querySelector(".stack-orbit-wrapper");
+        const projetosSection = document.getElementById("projetos");
+        const projetosStage = projetosSection.querySelector(".carousel-3d");
+        const criativoSection = document.getElementById("alem-do-codigo");
+        const driftItems = Array.from(criativoSection.querySelectorAll(".liquid-drift"));
+        const contatosFooter = document.getElementById("contatos");
+        const ambientCanvas = document.querySelector(".ambient-canvas");
+
+        if (prefersReducedMotion) {
+            revealItems.forEach((item) => item.classList.add("is-visible"));
+            stackOrbitStage.classList.add("is-unfolded");
+            specularGuide.style.transform = "scaleX(1)";
+        } else {
+            revealItems.forEach((item) => item.classList.add("is-visible"));
+
+            const clamp01 = (v) => Math.max(0, Math.min(1, v));
+            const lerp = (a, b, t) => a + (b - a) * t;
+            const smoothstep = (t) => t * t * (3 - 2 * t);
+
+            // Calcula progresso normalizado (0.0 ao entrar por baixo -> 0.5 no centro -> 1.0 ao sair pelo topo)
+            const getSectionProgress = (el) => {
+                const rect = el.getBoundingClientRect();
+                const vh = window.innerHeight || 1;
+                return clamp01((vh - rect.top) / (vh + rect.height));
+            };
+
+            let smoothScrollY = window.scrollY;
+            let currentSkew = 0;
+            let rafId = null;
+
+            const renderChoreography = () => {
+                rafId = null;
+                const vh = window.innerHeight || 1;
+                const targetScrollY = window.scrollY;
+                const deltaScroll = targetScrollY - smoothScrollY;
+                smoothScrollY = Math.abs(deltaScroll) < 0.25 ? targetScrollY : lerp(smoothScrollY, targetScrollY, 0.22);
+
+                // --- ATO 1: HERO -> SOBRE | Z-Axis Tunneling ---
+                const heroExit = smoothstep(clamp01(smoothScrollY / Math.max(320, heroSection.offsetHeight * 0.85)));
+                const heroZ = heroExit * 140;
+                const heroScale = 1 + heroExit * 0.08;
+                const heroBlur = heroExit * 6;
+                const heroOpacity = clamp01(1 - heroExit * 1.15);
+
+                heroTitle.style.transform = `translateZ(${(36 + heroZ).toFixed(1)}px) scale(${heroScale.toFixed(3)})`;
+                heroTiles.style.transform = `translateZ(${(50 + heroZ).toFixed(1)}px) scale(${heroScale.toFixed(3)})`;
+                heroSection.style.opacity = heroOpacity.toFixed(3);
+                heroSection.style.filter = heroBlur > 0.08 ? `blur(${heroBlur.toFixed(2)}px)` : "";
+                heroSection.style.pointerEvents = heroOpacity < 0.2 ? "none" : "";
+
+                const sobreProg = getSectionProgress(sobreSection);
+                const sobreEnter = smoothstep(clamp01(sobreProg / 0.35));
+                if (sobreProg >= 0.35 && sobreProg <= 0.65) {
+                    sobreSection.style.transform = "";
+                    sobreSection.style.opacity = "1";
+                } else {
+                    const sobreZ = (1 - sobreEnter) * -120;
+                    const sobreScale = 0.92 + sobreEnter * 0.08;
+                    sobreSection.style.transform = `perspective(1100px) translateZ(${sobreZ.toFixed(1)}px) scale(${sobreScale.toFixed(3)})`;
+                    sobreSection.style.opacity = clamp01(0.25 + sobreEnter * 0.75).toFixed(3);
+                }
+
+                // --- ATO 2: SOBRE -> ESPECIALIDADES | Morphing de Continuidade ---
+                const espProg = getSectionProgress(espSection);
+                const guideProgress = smoothstep(clamp01((espProg - 0.12) / 0.28));
+                specularGuide.style.transform = `scaleX(${guideProgress.toFixed(3)})`;
+
+                if (espProg >= 0.22) {
+                    stackOrbitStage.classList.add("is-unfolded");
+                } else {
+                    stackOrbitStage.classList.remove("is-unfolded");
+                }
+
+                // --- ATO 3: ESPECIALIDADES -> PROJETOS | Rack Focus Óptico ---
+                if (espProg >= 0.35 && espProg <= 0.65) {
+                    espSection.style.transform = "";
+                    espSection.style.filter = "";
+                } else if (espProg > 0.65) {
+                    const espExit = smoothstep(clamp01((espProg - 0.65) / 0.35));
+                    espSection.style.transform = `perspective(1100px) rotateX(${(espExit * 4).toFixed(2)}deg) scale(${(1 - espExit * 0.03).toFixed(3)})`;
+                    espSection.style.filter = `blur(${(espExit * 5).toFixed(2)}px)`;
+                } else {
+                    espSection.style.transform = "";
+                    espSection.style.filter = "";
+                }
+
+                const projProg = getSectionProgress(projetosSection);
+                const projEnter = smoothstep(clamp01(projProg / 0.35));
+                const projBlur = projProg >= 0.35 && projProg <= 0.65 ? 0 : (1 - projEnter) * 4;
+                projetosStage.style.filter = projBlur > 0.08 ? `blur(${projBlur.toFixed(2)}px)` : "";
+
+                // --- ATO 4: PROJETOS -> ALÉM DA PROGRAMAÇÃO | Shear & Liquid Drift ---
+                const criativoProg = getSectionProgress(criativoSection);
+                // Fator suave que zera na zona de repouso (0.35..0.65) sem salto brusco
+                let driftEnvelope = 0;
+                if (criativoProg < 0.35) {
+                    driftEnvelope = (criativoProg - 0.35) / 0.35; // -1 -> 0
+                } else if (criativoProg > 0.65) {
+                    driftEnvelope = (criativoProg - 0.65) / 0.35; // 0 -> +1
+                }
+                const targetSkew = Math.max(-1.5, Math.min(1.5, deltaScroll * 0.06));
+                currentSkew = lerp(currentSkew, targetSkew, 0.12);
+                const skewVal = Math.abs(currentSkew) < 0.02 ? 0 : currentSkew;
+
+                driftItems.forEach((el) => {
+                    const speed = parseFloat(el.dataset.speed || "1");
+                    const yShift = (1 - speed) * driftEnvelope * 72;
+                    if (Math.abs(yShift) < 0.05 && skewVal === 0) {
+                        el.style.transform = "";
+                    } else {
+                        el.style.transform = `translateY(${yShift.toFixed(1)}px) skewY(${skewVal.toFixed(2)}deg)`;
+                    }
+                });
+
+                // --- ATO 5: ALÉM DA PROGRAMAÇÃO -> CONTATOS | Eclipse Wipe ---
+                const maxScroll = Math.max(1, document.documentElement.scrollHeight - vh);
+                const distFromBottom = Math.max(0, maxScroll - smoothScrollY);
+                const eclipseT = smoothstep(clamp01(1 - distFromBottom / 250));
+                if (eclipseT >= 0.99) {
+                    contatosFooter.style.clipPath = "";
+                } else {
+                    const rx = 45 + eclipseT * 85;
+                    const ry = 20 + eclipseT * 100;
+                    contatosFooter.style.clipPath = `ellipse(${rx.toFixed(1)}% ${ry.toFixed(1)}% at 50% 100%)`;
+                }
+                ambientCanvas.classList.toggle("is-lunar-warm", eclipseT > 0.35);
+
+                // Continua apenas enquanto houver inércia ou scroll pendente (0% CPU em repouso)
+                if (Math.abs(targetScrollY - smoothScrollY) > 0.25 || Math.abs(currentSkew) > 0.02) {
+                    scheduleTick();
+                }
+            };
+
+            const scheduleTick = () => {
+                if (rafId === null) {
+                    rafId = requestAnimationFrame(renderChoreography);
+                }
+            };
+
+            window.addEventListener("scroll", scheduleTick, { passive: true });
+            window.addEventListener("resize", scheduleTick, { passive: true });
+            scheduleTick();
+        }
+
+        // Reflexo Especular Dinâmico (Cursor-Tracked Light) e Tilt 3D Interativo
+        if (!prefersReducedMotion) {
+            document.querySelectorAll(".glass-3d").forEach((panel) => {
+                panel.addEventListener("mousemove", (e) => {
+                    const rect = panel.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+
+                    panel.style.setProperty("--mouse-x", `${x}px`);
+                    panel.style.setProperty("--mouse-y", `${y}px`);
+
+                    if (panel.classList.contains("tilt-3d")) {
+                        const normX = (x / rect.width) - 0.5;
+                        const normY = (y / rect.height) - 0.5;
+                        const rotateY = normX * 8;
+                        const rotateX = -normY * 8;
+                        panel.style.transform = `perspective(1100px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
+                    }
+                });
+
+                panel.addEventListener("mouseleave", () => {
+                    if (panel.classList.contains("tilt-3d")) {
+                        panel.style.transform = "";
+                    }
+                });
+            });
+        }
+
+        // Carrossel CoverFlow 3D Multimodal (Clique + Arraste + Teclado)
+        const carousel = document.querySelector(".carousel-3d");
+        const stage = document.querySelector(".carousel-stage");
+        const slides = Array.from(document.querySelectorAll(".carousel-stage .projeto"));
+        const dots = Array.from(document.querySelectorAll(".carousel-dots .dot"));
+        const prevBtn = document.querySelector(".carousel-btn.prev");
+        const nextBtn = document.querySelector(".carousel-btn.next");
+        let currentIndex = 0;
+
+        function updateCarousel(index) {
+            const total = slides.length;
+            currentIndex = (index + total) % total;
+            const prevIndex = (currentIndex - 1 + total) % total;
+            const nextIndex = (currentIndex + 1) % total;
+
+            slides.forEach((slide, i) => {
+                slide.classList.remove("is-active", "is-prev", "is-next");
+                if (i === currentIndex) {
+                    slide.classList.add("is-active");
+                } else if (i === prevIndex) {
+                    slide.classList.add("is-prev");
+                } else if (i === nextIndex) {
+                    slide.classList.add("is-next");
+                }
+            });
+
+            dots.forEach((dot, i) => {
+                dot.classList.toggle("is-active", i === currentIndex);
+            });
+        }
+
+        prevBtn.addEventListener("click", () => updateCarousel(currentIndex - 1));
+        nextBtn.addEventListener("click", () => updateCarousel(currentIndex + 1));
+
+        dots.forEach((dot) => {
+            dot.addEventListener("click", () => updateCarousel(Number(dot.dataset.slide)));
+        });
+
+        slides.forEach((slide, i) => {
+            slide.addEventListener("click", () => {
+                if (i !== currentIndex) {
+                    updateCarousel(i);
+                }
+            });
+        });
+
+        // Gestos Pointer (Arraste / Swipe)
+        let pointerStartX = 0;
+        let isDragging = false;
+
+        stage.addEventListener("pointerdown", (e) => {
+            if (e.target.closest("a")) return;
+            pointerStartX = e.clientX;
+            isDragging = true;
+        });
+
+        stage.addEventListener("pointerup", (e) => {
+            if (!isDragging) return;
+            isDragging = false;
+            const deltaX = e.clientX - pointerStartX;
+            if (Math.abs(deltaX) > 45) {
+                updateCarousel(deltaX < 0 ? currentIndex + 1 : currentIndex - 1);
+            }
+        });
+
+        stage.addEventListener("pointercancel", () => {
+            isDragging = false;
+        });
+
+        // Navegação por Teclado
+        carousel.addEventListener("keydown", (e) => {
+            if (e.key === "ArrowLeft") {
+                e.preventDefault();
+                updateCarousel(currentIndex - 1);
+            } else if (e.key === "ArrowRight") {
+                e.preventDefault();
+                updateCarousel(currentIndex + 1);
+            }
+        });
+
+        // Dock Magnético estilo macOS
+        if (!prefersReducedMotion) {
+            const dock = document.querySelector(".dock-container");
+            const dockItems = Array.from(dock.querySelectorAll(".info_contato"));
+
+            dock.addEventListener("mousemove", (e) => {
+                dockItems.forEach((item) => {
+                    const rect = item.getBoundingClientRect();
+                    const itemCenterX = rect.left + rect.width / 2;
+                    const distance = Math.abs(e.clientX - itemCenterX);
+                    const scale = Math.max(1, 1.38 - distance / 140);
+                    const lift = (scale - 1) * -28;
+                    item.style.transform = `translateY(${lift.toFixed(1)}px) scale(${scale.toFixed(3)})`;
+                });
+            });
+
+            dock.addEventListener("mouseleave", () => {
+                dockItems.forEach((item) => {
+                    item.style.transform = "";
+                });
+            });
+        }
+
+        // Galeria Além da Programação: Tilt suave (±3°) e Lightbox
+        const artCards = document.querySelectorAll(".art-card");
+        const lightbox = document.getElementById("art-lightbox");
+        const lightboxImg = lightbox.querySelector(".lightbox-img");
+        const lightboxTitle = document.getElementById("lightbox-title");
+        const lightboxMeta = document.getElementById("lightbox-meta");
+        const lightboxClose = lightbox.querySelector(".lightbox-close");
+        const lightboxBackdrop = lightbox.querySelector(".lightbox-backdrop");
+
+        if (!prefersReducedMotion) {
+            artCards.forEach((card) => {
+                card.addEventListener("mousemove", (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const normX = (e.clientX - rect.left) / rect.width - 0.5;
+                    const normY = (e.clientY - rect.top) / rect.height - 0.5;
+                    const rotateY = (normX * 6).toFixed(2);
+                    const rotateX = (-normY * 6).toFixed(2);
+                    card.style.transform = `perspective(900px) translateZ(14px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+                });
+
+                card.addEventListener("mouseleave", () => {
+                    card.style.transform = "";
+                });
+            });
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove("is-open");
+            lightbox.setAttribute("aria-hidden", "true");
+        }
+
+        artCards.forEach((card) => {
+            card.addEventListener("click", () => {
+                const img = card.querySelector("img");
+                if (!img || img.style.display === "none") return;
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightboxTitle.textContent = card.dataset.title || "";
+                lightboxMeta.textContent = card.dataset.meta || "";
+                lightbox.classList.add("is-open");
+                lightbox.setAttribute("aria-hidden", "false");
+            });
+        });
+
+        lightboxClose.addEventListener("click", closeLightbox);
+        lightboxBackdrop.addEventListener("click", closeLightbox);
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && lightbox.classList.contains("is-open")) {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
