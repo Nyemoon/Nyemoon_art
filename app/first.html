@@ -6,9 +6,13 @@
     <title>Portfólio Nyemoon — Spatial UI</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
 </head>
 <body id="topo">
     <!-- Canvas Atmosférico com Orbes de Luz Difusa -->
@@ -38,19 +42,19 @@
     </nav>
 
     <main class="container">
-        <!-- 1. Hero Section: Abertura Livre e Espacial (sem card envoltório) -->
+        <!-- 1. Hero Section: Abertura Livre e Espacial -->
         <section class="hero-spatial reveal-3d is-visible">
             <span class="hero-status"><span class="status-dot"></span>Available for AI &amp; Web Engineering</span>
-            <h1 >Nice to meet you, I'm</h1>
+            <h1>Nice to meet you, I'm</h1>
 
-            <div class="div-pulsando" aria-label="Nyemoon">
-                <div class="azule tile-3d">N</div>
-                <div class="azule_two tile-3d">y</div>
-                <div class="azule tile-3d">e</div>
-                <div class="azule_two tile-3d">m</div>
-                <div class="azule tile-3d">o</div>
-                <div class="azule_two tile-3d">o</div>
-                <div class="azule tile-3d">n</div>
+            <div class="div-pulsando" id="nyemoon-living" aria-label="Nyemoon">
+                <div class="azule tile-3d" data-letter="N"><span class="tile-char">N</span></div>
+                <div class="azule_two tile-3d" data-letter="y"><span class="tile-char">y</span></div>
+                <div class="azule tile-3d" data-letter="e"><span class="tile-char">e</span></div>
+                <div class="azule_two tile-3d" data-letter="m"><span class="tile-char">m</span></div>
+                <div class="azule tile-3d" data-letter="o"><span class="tile-char">o</span></div>
+                <div class="azule_two tile-3d" data-letter="o"><span class="tile-char">o</span></div>
+                <div class="azule tile-3d" data-letter="n"><span class="tile-char">n</span></div>
             </div>
 
             <a href="#sobre" class="scroll-hint" aria-label="Rolar para Sobre">
@@ -59,8 +63,8 @@
             </a>
         </section>
 
-        <!-- 2. Seção Sobre: Composição Editorial Assimétrica (sem card externo) -->
-        <section class="section-sobre reveal-3d" id="sobre">
+        <!-- 2. Seção Sobre: Duotone Índigo & Ciano -->
+        <section class="section-sobre theme-sobre reveal-3d" id="sobre">
             <div class="sobre-visual">
                 <div class="foto-frame">
                     <img class="foto" src="/images/foto.jpeg" alt="Foto de Nyemoon">
@@ -79,8 +83,8 @@
             <div class="specular-guide" aria-hidden="true"></div>
         </section>
 
-        <!-- 3. Seção Especialidades: Órbita Circular 3D de Tecnologias -->
-        <section class="section-especialidades reveal-3d" id="especialidades">
+        <!-- 3. Seção Especialidades: Órbita Circular 3D com Caixas Coloridas -->
+        <section class="section-especialidades theme-skills reveal-3d" id="especialidades">
             <div class="section-header section-header-center">
                 <span class="section-eyebrow">02 / Stack &amp; Domínio</span>
                 <h2 class="section-titulo">Nyemoon Speciality's</h2>
@@ -91,7 +95,7 @@
                 <div class="stack-orbit-stage">
                     <div class="stack-orbit-axis" aria-hidden="true"></div>
                     <div class="stack-orbit-ring" id="stack-orbit-ring" style="--orbit-angle: 0;">
-                        <button type="button" class="stack-cube-node is-active" style="--i: 0;" data-index="0" aria-label="Python e Automação">
+                        <button type="button" class="stack-cube-node cube-theme-python is-active" style="--i: 0;" data-index="0" aria-label="Python e Automação">
                             <span class="cube-3d">
                                 <span class="cube-face cube-front">
                                     <i class="fa-brands fa-python"></i>
@@ -105,7 +109,7 @@
                             </span>
                         </button>
 
-                        <button type="button" class="stack-cube-node" style="--i: 1;" data-index="1" aria-label="IA e LLMs">
+                        <button type="button" class="stack-cube-node cube-theme-ai" style="--i: 1;" data-index="1" aria-label="IA e LLMs">
                             <span class="cube-3d">
                                 <span class="cube-face cube-front">
                                     <i class="fa-solid fa-brain"></i>
@@ -119,7 +123,7 @@
                             </span>
                         </button>
 
-                        <button type="button" class="stack-cube-node" style="--i: 2;" data-index="2" aria-label="Desenvolvimento Web">
+                        <button type="button" class="stack-cube-node cube-theme-web" style="--i: 2;" data-index="2" aria-label="Desenvolvimento Web">
                             <span class="cube-3d">
                                 <span class="cube-face cube-front">
                                     <i class="fa-brands fa-react"></i>
@@ -133,7 +137,7 @@
                             </span>
                         </button>
 
-                        <button type="button" class="stack-cube-node" style="--i: 3;" data-index="3" aria-label="Dados e Machine Learning">
+                        <button type="button" class="stack-cube-node cube-theme-data" style="--i: 3;" data-index="3" aria-label="Dados e Machine Learning">
                             <span class="cube-3d">
                                 <span class="cube-face cube-front">
                                     <i class="fa-solid fa-chart-line"></i>
@@ -147,7 +151,7 @@
                             </span>
                         </button>
 
-                        <button type="button" class="stack-cube-node" style="--i: 4;" data-index="4" aria-label="Oracle Cloud e Deploy">
+                        <button type="button" class="stack-cube-node cube-theme-cloud" style="--i: 4;" data-index="4" aria-label="Oracle Cloud e Deploy">
                             <span class="cube-3d">
                                 <span class="cube-face cube-front">
                                     <i class="fa-solid fa-cloud"></i>
@@ -161,7 +165,7 @@
                             </span>
                         </button>
 
-                        <button type="button" class="stack-cube-node" style="--i: 5;" data-index="5" aria-label="Back-end e Ferramentas">
+                        <button type="button" class="stack-cube-node cube-theme-ops" style="--i: 5;" data-index="5" aria-label="Back-end e Ferramentas">
                             <span class="cube-3d">
                                 <span class="cube-face cube-front">
                                     <i class="fa-solid fa-terminal"></i>
@@ -177,8 +181,8 @@
                     </div>
                 </div>
 
-                <!-- Textos exibidos embaixo das caixas 3D -->
-                <div class="stack-detail-panel glass-3d" id="stack-detail-panel" aria-live="polite">
+                <!-- Painel de Detalhes Sincronizado com a Cor do Cubo -->
+                <div class="stack-detail-panel glass-3d cube-theme-python" id="stack-detail-panel" aria-live="polite">
                     <div class="stack-detail-header">
                         <span class="stack-detail-index" id="stack-detail-index">01 / 06</span>
                         <h3 class="spec-titulo" id="stack-detail-title">Python &amp; Automação</h3>
@@ -194,8 +198,8 @@
             </div>
         </section>
 
-        <!-- 4. Seção Projetos: Palco Amplo Full-Bleed (sem card externo) -->
-        <section class="section-projetos reveal-3d" id="projetos">
+        <!-- 4. Seção Projetos: Duotone Alternado entre Cards (Índigo/Ciano & Ameixa/Pêssego) -->
+        <section class="section-projetos theme-projetos reveal-3d" id="projetos">
             <div class="section-header section-header-center">
                 <span class="section-eyebrow">03 / Portfólio</span>
                 <h2 class="section-titulo">Projetos</h2>
@@ -207,9 +211,9 @@
                 </button>
 
                 <div class="carousel-stage">
-                    <article class="projeto glass-3d projeto1 is-active" data-index="0">
+                    <article class="projeto glass-3d card-tone-a projeto1 is-active" data-index="0">
                         <div class="projeto-top">
-                            <span class="projeto-badge">01 / 03</span>
+                            <span class="projeto-badge">01 / 06</span>
                             <span class="projeto-hint">CI/CD • 66 testes</span>
                         </div>
                         <h5>Validador e Padronizador de Planilhas para Power BI</h5>
@@ -218,30 +222,36 @@
                         <div class="stack-pills">
                             <span class="stack-tag">Python</span>
                             <span class="stack-tag">CLI / Web</span>
+                            <span class="stack-tag">Pandas</span>
+                            <span class="stack-tag">Streamlit</span>
                             <span class="stack-tag">GitHub Actions</span>
+                            <span class="stack-tag">pytest</span>
                         </div>
-                        <a href="https://github.com/Nyemoon/Data_Pipeline_Validator" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        <a href="https://github.com/Nyemoon/Data_Pipeline_Validator" target="_blank" rel="noopener noreferrer" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                     </article>
 
-                    <article class="projeto glass-3d projeto2 is-next" data-index="1">
+                    <article class="projeto glass-3d card-tone-b projeto2 is-next" data-index="1">
                         <div class="projeto-top">
-                            <span class="projeto-badge">02 / 03</span>
+                            <span class="projeto-badge">02 / 06</span>
                             <span class="projeto-hint">124 testes • Privacy-first</span>
                         </div>
                         <h5>May – Agente de IA para Análise de Dados</h5>
                         <h6>Descrição</h6>
                         <p class="p">Agente inteligente com function calling para consultas em documentos e planilhas, realizando cálculos via código e exportando relatórios interativos (HTML/PDF).</p>
                         <div class="stack-pills">
-                            <span class="stack-tag">LLMs</span>
+                            <span class="stack-tag">Python</span>
                             <span class="stack-tag">Function Calling</span>
                             <span class="stack-tag">CI/CD</span>
+                            <span class="stack-tag">Gemini API</span>
+                            <span class="stack-tag">Pandas</span>
+                            <span class="stack-tag">Streamlit</span>
                         </div>
-                        <a href="https://github.com/Nyemoon/May" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        <a href="https://github.com/Nyemoon/May" target="_blank" rel="noopener noreferrer" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                     </article>
 
-                    <article class="projeto glass-3d projeto3 is-prev" data-index="2">
+                    <article class="projeto glass-3d card-tone-a projeto3" data-index="2">
                         <div class="projeto-top">
-                            <span class="projeto-badge">03 / 03</span>
+                            <span class="projeto-badge">03 / 06</span>
                             <span class="projeto-hint">Kalah &amp; Oware</span>
                         </div>
                         <h5>Kanay Oware — Jogo Interativo de Mancala</h5>
@@ -252,7 +262,62 @@
                             <span class="stack-tag">Vite</span>
                             <span class="stack-tag">CSS3</span>
                         </div>
-                        <a href="https://github.com/Nyemoon/Kanay_Oware" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        <a href="https://github.com/Nyemoon/Kanay_Oware" target="_blank" rel="noopener noreferrer" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </article>
+
+                    <article class="projeto glass-3d card-tone-b projeto4" data-index="3">
+                        <div class="projeto-top">
+                            <span class="projeto-badge">04 / 06</span>
+                            <span class="projeto-hint">Arch Linux • Discord Alerts</span>
+                        </div>
+                        <h5>Shinigami de Memória</h5>
+                        <h6>Descrição</h6>
+                        <p class="p">Monitor passivo de RAM e swap para Arch Linux em segundo plano que notifica o Discord em níveis críticos com embeds e gráficos de barras gerados sob demanda em subprocesso.</p>
+                        <div class="stack-pills">
+                            <span class="stack-tag">Python</span>
+                            <span class="stack-tag">psutil</span>
+                            <span class="stack-tag">matplotlib</span>
+                            <span class="stack-tag">systemd</span>
+                            <span class="stack-tag">Discord Webhook</span>
+                        </div>
+                        <a href="#" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </article>
+
+                    <article class="projeto glass-3d card-tone-a projeto5" data-index="4">
+                        <div class="projeto-top">
+                            <span class="projeto-badge">05 / 06</span>
+                            <span class="projeto-hint">16 testes • SSO Caddy</span>
+                        </div>
+                        <h5>masterpiece — Telemetria Musical</h5>
+                        <h6>Descrição</h6>
+                        <p class="p">Pipeline multiusuário que coleta scrobbles do ListenBrainz/Last.fm, enriquece capas via Deezer API, armazena em PostgreSQL e exibe parede de capas no Django e 12 painéis no Grafana com SSO via Caddy.</p>
+                        <div class="stack-pills">
+                            <span class="stack-tag">Python</span>
+                            <span class="stack-tag">Django</span>
+                            <span class="stack-tag">PostgreSQL</span>
+                            <span class="stack-tag">Grafana</span>
+                            <span class="stack-tag">Caddy</span>
+                            <span class="stack-tag">Docker</span>
+                        </div>
+                        <a href="https://github.com/Nyemoon/music" target="_blank" rel="noopener noreferrer" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </article>
+
+                    <article class="projeto glass-3d card-tone-b projeto6 is-prev" data-index="5">
+                        <div class="projeto-top">
+                            <span class="projeto-badge">06 / 06</span>
+                            <span class="projeto-hint">KVM/QEMU • Idempotente</span>
+                        </div>
+                        <h5>vm-lab — Laboratório KVM &amp; Ansible</h5>
+                        <h6>Descrição</h6>
+                        <p class="p">Laboratório local reproduzível no Arch Linux para subir VMs Ubuntu 24.04 com KVM/QEMU + libvirt, gerenciar snapshots em segundos e provisionar servidores de forma idempotente via cloud-init e Ansible.</p>
+                        <div class="stack-pills">
+                            <span class="stack-tag">KVM/QEMU</span>
+                            <span class="stack-tag">libvirt</span>
+                            <span class="stack-tag">Ansible</span>
+                            <span class="stack-tag">cloud-init</span>
+                            <span class="stack-tag">Bash</span>
+                        </div>
+                        <a href="#" class="projeto-link">Link Github <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                     </article>
                 </div>
 
@@ -265,93 +330,163 @@
                 <button class="dot is-active" type="button" aria-label="Projeto 1" data-slide="0"></button>
                 <button class="dot" type="button" aria-label="Projeto 2" data-slide="1"></button>
                 <button class="dot" type="button" aria-label="Projeto 3" data-slide="2"></button>
+                <button class="dot" type="button" aria-label="Projeto 4" data-slide="3"></button>
+                <button class="dot" type="button" aria-label="Projeto 5" data-slide="4"></button>
+                <button class="dot" type="button" aria-label="Projeto 6" data-slide="5"></button>
             </div>
         </section>
 
-        <!-- 5. Seção Além da Programação: Arte, Hobbies & TikTok -->
-        <section class="section-criativo reveal-3d" id="alem-do-codigo">
-            <div class="section-header liquid-drift" data-speed="0.92">
-                <span class="section-eyebrow">04 / Lado Criativo</span>
-                <h2 class="section-titulo">Além da Programação</h2>
-                <p class="p criativo-manifesto">
-                    Entre linhas de código e arquiteturas de IA, encontro equilíbrio na ilustração, na escrita e na observação do universo. Esse olhar artístico molda a sensibilidade visual e narrativa que levo para cada interface que construo.
-                </p>
-                <div class="hobby-pills" aria-label="Interesses e hobbies">
-                    <span class="hobby-tag">Ilustração</span>
-                    <span class="hobby-tag">Escrita</span>
-                    <span class="hobby-tag">Astronomia</span>
-                    <span class="hobby-tag">Design Visual</span>
-                </div>
-            </div>
+        <!-- 5. Seção Além da Programação: Livro Pop-Up à Esquerda + Manifesto & TikTok à Direita -->
+        <section class="section-criativo theme-criativo reveal-3d" id="alem-do-codigo">
+            <div class="creative-layout">
+                <!-- Coluna Esquerda: Livro Pop-Up 3D Hiper-Realista -->
+                <div class="popup-book-column liquid-drift" data-speed="0.96">
+                    <div class="popup-book-stage" id="popup-book" aria-label="Livro Pop-up de Artes de Nyemoon">
+                        <div class="book-assembly is-closed" id="book-assembly">
+                            <div class="book-hardcover" aria-hidden="true"></div>
+                            <div class="page-stack-left" aria-hidden="true"></div>
+                            <div class="page-stack-right" aria-hidden="true"></div>
 
-            <div class="creative-grid">
-                <div class="arts-gallery liquid-drift" data-speed="1.0">
-                    <figure class="art-card art-ratio-4x5 art-offset-up" data-title="Soney Sonic" data-meta="Ilustração Digital • 2026">
-                        <div class="art-media art-fallback-1">
-                            <img src="/images/arts/art1.jpeg" alt="Soney Sonic" loading="lazy" onerror="this.style.display='none'">
-                            <span class="art-placeholder-label"><i class="fa-regular fa-image"></i> /images/arts/arte-1.webp</span>
+                            <div class="book-pages-area" id="book-pages-area">
+                                <div class="book-spine" aria-hidden="true"></div>
+
+                                <!-- Capa Frontal Articulada (Inicialmente fechada) -->
+                                <div class="book-front-cover" id="book-front-cover" role="button" tabindex="0" aria-label="Abrir livro de artes">
+                                    <div class="front-cover-face front-cover-outside">
+                                        <span class="cover-emblem"><i class="fa-solid fa-moon"></i></span>
+                                        <span class="cover-eyebrow">Sketchbook &amp; Pop-Up</span>
+                                        <h3 class="cover-title">Nyemoon<br>Artbook</h3>
+                                        <span class="cover-cta">Clique para abrir <i class="fa-solid fa-book-open"></i></span>
+                                    </div>
+                                    <div class="front-cover-face front-cover-inside" aria-hidden="true"></div>
+                                </div>
+
+                                <!-- Base Esquerda Fixa: Capítulo I -->
+                                <div class="book-base-left">
+                                    <span class="book-chapter">Capítulo I</span>
+                                    <h3>Soney Sonic</h3>
+                                    <p class="p">Estudo de luz, contraste e movimento feito à mão com grafite 6B. Cada traço explora velocidade e expressão no papel.</p>
+                                    <span class="book-medium"><i class="fa-solid fa-pencil"></i> Lápis 6B sobre papel</span>
+                                </div>
+
+                                <!-- Folha 0: Frente = Pop-up Cap. I | Verso = Texto Cap. II -->
+                                <article class="book-sheet" data-sheet="0" style="z-index: 4; --pop-open: 0;">
+                                    <div class="sheet-face sheet-front" data-title="Soney Sonic" data-meta="Desenho à lápis 6B • 2026">
+                                        <div class="popup-cutout" role="button" tabindex="0" aria-label="Ampliar arte Soney Sonic">
+                                            <div class="popup-shadow" aria-hidden="true"></div>
+                                            <div class="popup-strut" aria-hidden="true"></div>
+                                            <div class="popup-stand">
+                                                <img src="/images/arts/art1.jpeg" alt="Soney Sonic" loading="lazy" onerror="this.style.display='none'">
+                                                <span class="art-placeholder-label"><i class="fa-regular fa-image"></i> Soney Sonic</span>
+                                                <span class="popup-zoom-badge"><i class="fa-solid fa-expand"></i></span>
+                                            </div>
+                                            <div class="popup-label-ribbon">Soney Sonic • 2026</div>
+                                        </div>
+                                        <span class="sheet-curl-shadow" aria-hidden="true"></span>
+                                    </div>
+                                    <div class="sheet-face sheet-back">
+                                        <span class="book-chapter">Capítulo II</span>
+                                        <h3>Tengen Uzui</h3>
+                                        <p class="p">Hachuras firmes e composição dramática à caneta, equilibrando detalhes ornamentais e presença visual.</p>
+                                        <span class="book-medium"><i class="fa-solid fa-pen-nib"></i> Nanquim &amp; Caneta • 2026</span>
+                                    </div>
+                                </article>
+
+                                <!-- Folha 1: Frente = Pop-up Cap. II | Verso = Texto Cap. III -->
+                                <article class="book-sheet" data-sheet="1" style="z-index: 3; --pop-open: 0;">
+                                    <div class="sheet-face sheet-front" data-title="Tengen Uzui" data-meta="Desenho à caneta • 2026">
+                                        <div class="popup-cutout" role="button" tabindex="0" aria-label="Ampliar arte Tengen Uzui">
+                                            <div class="popup-shadow" aria-hidden="true"></div>
+                                            <div class="popup-strut" aria-hidden="true"></div>
+                                            <div class="popup-stand">
+                                                <img src="/images/arts/art2.jpeg" alt="Tengen Uzui" loading="lazy" onerror="this.style.display='none'">
+                                                <span class="art-placeholder-label"><i class="fa-regular fa-image"></i> Tengen Uzui</span>
+                                                <span class="popup-zoom-badge"><i class="fa-solid fa-expand"></i></span>
+                                            </div>
+                                            <div class="popup-label-ribbon">Tengen Uzui • 2026</div>
+                                        </div>
+                                        <span class="sheet-curl-shadow" aria-hidden="true"></span>
+                                    </div>
+                                    <div class="sheet-face sheet-back">
+                                        <span class="book-chapter">Capítulo III</span>
+                                        <h3>Nyemoon Art</h3>
+                                        <p class="p">O universo visual que dá nome a este portfólio: atmosfera noturna, identidade própria e liberdade criativa fora do código.</p>
+                                        <span class="book-medium"><i class="fa-solid fa-moon"></i> Projeto Autoral • 2026</span>
+                                    </div>
+                                </article>
+
+                                <!-- Folha 2: Frente = Pop-up Cap. III (Última folha direita) -->
+                                <article class="book-sheet is-last-sheet" data-sheet="2" style="z-index: 2; --pop-open: 0;">
+                                    <div class="sheet-face sheet-front" data-title="Nyemoon Art" data-meta="Projeto pessoal • 2026">
+                                        <div class="popup-cutout" role="button" tabindex="0" aria-label="Ampliar arte Nyemoon Art">
+                                            <div class="popup-shadow" aria-hidden="true"></div>
+                                            <div class="popup-strut" aria-hidden="true"></div>
+                                            <div class="popup-stand">
+                                                <img src="/images/arts/art3.jpeg" alt="Nyemoon Art" loading="lazy" onerror="this.style.display='none'">
+                                                <span class="art-placeholder-label"><i class="fa-regular fa-image"></i> Nyemoon Art</span>
+                                                <span class="popup-zoom-badge"><i class="fa-solid fa-expand"></i></span>
+                                            </div>
+                                            <div class="popup-label-ribbon">Nyemoon Art • 2026</div>
+                                        </div>
+                                        <span class="sheet-curl-shadow" aria-hidden="true"></span>
+                                    </div>
+                                    <div class="sheet-face sheet-back"></div>
+                                </article>
+                            </div>
                         </div>
-                        <figcaption class="art-caption">
-                            <strong>Soney Sonic</strong>
-                            <span> Desenho à lapis 6B • 2026</span>
-                        </figcaption>
-                    </figure>
-
-                    <figure class="art-card art-ratio-1x1 art-offset-down" data-title="Tengen Uzui" data-meta="Desenho à lapis 2B e 6B • 2026">
-                        <div class="art-media art-fallback-2">
-                            <img src="/images/arts/art2.jpeg" alt="Tengen Uzui" loading="lazy" onerror="this.style.display='none'">
-                            <span class="art-placeholder-label"><i class="fa-regular fa-image"></i> /images/arts/arte-2.webp</span>
-                        </div>
-                        <figcaption class="art-caption">
-                            <strong>Tengen Uzui</strong>
-                            <span> Desenho à caneta • 2026</span>
-                        </figcaption>
-                    </figure>
-
-                    <figure class="art-card art-ratio-4x5 art-offset-mid" data-title="Fragmentos de Luz" data-meta="Sketchbook • 2025">
-                        <div class="art-media art-fallback-3">
-                            <img src="/images/arts/art3.jpeg" alt="Fragmentos de Luz — Sketchbook" loading="lazy" onerror="this.style.display='none'">
-                            <span class="art-placeholder-label"><i class="fa-regular fa-image"></i> /images/arts/arte-3.webp</span>
-                        </div>
-                        <figcaption class="art-caption">
-                            <strong>Nyemoon Art</strong>
-                            <span>Projeto pessoal • 2026</span>
-                        </figcaption>
-                    </figure>
-                </div>
-
-                <aside class="tiktok-card liquid-drift" data-speed="1.08" aria-label="Destaque TikTok">
-                    <div class="tiktok-overlay"></div>
-                    <div class="tiktok-top">
-                        <span class="tiktok-badge"><i class="fa-brands fa-tiktok"></i></span>
-                        <span class="tiktok-tag">9:16 • Reels &amp; Shorts</span>
+                        <p class="book-drag-hint" id="book-hint">Clique no livro para abrir • Clique nas páginas para folhear</p>
                     </div>
-                    <div class="tiktok-bottom">
-                        <h3>Processo criativo, arte e bastidores</h3>
-                        <p class="p">Time-lapses de ilustração, experimentos visuais e rotina dev em vídeos curtos.</p>
-                        <a href="https://www.tiktok.com/@nyemoon_?_r=1&_t=ZS-9BXQcKyjxWH" class="tiktok-btn" aria-label="Abrir perfil no TikTok">
-                            <span>@nyemoon</span>
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
+                </div>
+
+                <!-- Coluna Direita: Manifesto + TikTok -->
+                <div class="creative-side liquid-drift" data-speed="1.05">
+                    <div class="section-header">
+                        <span class="section-eyebrow">04 / Lado Criativo</span>
+                        <h2 class="section-titulo">Além da Programação</h2>
+                        <p class="p criativo-manifesto">
+                            Além de programadora, desde criança desenvolvi minha paixão pelos desenhos. Tudo começou com um sonho de ser tão boa quanto meu irmão, mas nesse processo acabei aprendendo com ele que todo artista é único e cada um tem sua própria beleza no fazer artístico. Amo desenhar, criar meu próprio estilo e expressar a minha verdade por meio da arte. Não é um caminho fácil, mas encontro nesse meu outro lado um refúgio e um lugar onde posso ser exatamente quem eu sou.
+                        </p>
+                        <div class="hobby-pills" aria-label="Interesses e hobbies">
+                            <span class="hobby-tag">Ilustração</span>
+                            <span class="hobby-tag">Pintura</span>
+                            <span class="hobby-tag">Estilo próprio</span>
+                            <span class="hobby-tag">Liberdade</span>
+                        </div>
                     </div>
-                </aside>
+
+                    <aside class="tiktok-card" aria-label="Destaque TikTok">
+                        <div class="tiktok-overlay"></div>
+                        <div class="tiktok-top">
+                            <span class="tiktok-badge"><i class="fa-brands fa-tiktok"></i></span>
+                            <span class="tiktok-tag">9:16 • Reels &amp; Shorts</span>
+                        </div>
+                        <div class="tiktok-bottom">
+                            <h3>Processo criativo, arte e inspirações</h3>
+                            <p class="p">Gosto de dar vida aos sonhos — todos aqueles que cabem dentro de um pedaço de papel.</p>
+                            <a href="https://www.tiktok.com/@nyemoon_?_r=1&_t=ZS-9BXQcKyjxWH" target="_blank" rel="noopener noreferrer" class="tiktok-btn" aria-label="Abrir perfil no TikTok">
+                                <span>@nyemoon</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </aside>
+                </div>
             </div>
         </section>
 
         <!-- 6. Seção Contatos: Encerramento Aberto com Dock Flutuante -->
-        <footer class="contatos-footer reveal-3d" id="contatos">
+        <footer class="contatos-footer theme-contatos reveal-3d" id="contatos">
             <span class="section-eyebrow">05 / Conexões</span>
             <h2 class="section-titulo">Vamos construir algo incrível?</h2>
             <p class="p contatos-sub">Me encontre por aqui:</p>
             <div class="dock-container" role="navigation" aria-label="Redes e contatos">
                 <div class="info_contato" data-label="Instagram">
-                    <a href="https://www.instagram.com/_ketlyn17_lyn?knvt=bjR3eWUzenM4NGJi" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.instagram.com/_ketlyn17_lyn?knvt=bjR3eWUzenM4NGJi" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                 </div>
                 <div class="info_contato" data-label="GitHub">
-                    <a href="https://github.com/Nyemoon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://github.com/Nyemoon" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                 </div>
                 <div class="info_contato" data-label="LinkedIn">
-                    <a href="https://www.linkedin.com/in/ketlynbarbosalima/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/in/ketlynbarbosalima/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
                 </div>
                 <div class="info_contato" data-label="E-mail">
                     <a href="#" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
@@ -361,7 +496,7 @@
     </main>
 
     <!-- Lightbox Modal para Visualização Ampliada das Artes -->
-    <div class="art-lightbox" id="art-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="art-lightbox" id="art-lightbox" role="dialog" aria-modal="true" inert aria-labelledby="lightbox-title">
         <div class="lightbox-backdrop"></div>
         <div class="lightbox-content glass-3d">
             <button class="lightbox-close" type="button" aria-label="Fechar visualização">
@@ -378,40 +513,220 @@
     <script>
         const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-        // Órbita Circular 3D de Stack & Domínio
+        // ============================================================
+        // 1. NOME "NYEMOON" COM VONTADE PRÓPRIA (Comportamento Autônomo + Reativo)
+        // ============================================================
+        const nyemoonContainer = document.getElementById("nyemoon-living");
+        const livingTiles = Array.from(nyemoonContainer.querySelectorAll(".tile-3d"));
+
+        if (!prefersReducedMotion && livingTiles.length > 0) {
+            const tileStates = livingTiles.map((el, idx) => ({
+                el,
+                idx,
+                rx: 0,
+                ry: 0,
+                rz: 0,
+                ty: 0,
+                scale: 1,
+                targetRx: 0,
+                targetRy: 0,
+                targetRz: 0,
+                targetTy: 0,
+                targetScale: 1,
+                isActing: false
+            }));
+
+            let mouseX = -9999;
+            let mouseY = -9999;
+
+            window.addEventListener("mousemove", (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+            }, { passive: true });
+
+            // Clique em uma letra faz ela dar um salto mortal e contamina as vizinhas
+            tileStates.forEach((state, i) => {
+                state.el.addEventListener("click", () => {
+                    state.isActing = true;
+                    state.el.classList.add("is-excited");
+                    state.targetTy = -24;
+                    state.targetScale = 1.24;
+                    state.targetRz = (Math.random() > 0.5 ? 1 : -1) * 14;
+                    state.targetRy = 360;
+
+                    setTimeout(() => {
+                        state.targetTy = 0;
+                        state.targetScale = 1;
+                        state.targetRz = 0;
+                        state.targetRy = 0;
+                        state.el.classList.remove("is-excited");
+                        state.isActing = false;
+                    }, 620);
+
+                    // Reação em cadeia nas letras vizinhas
+                    [-1, 1].forEach((offset) => {
+                        const neighbor = tileStates[i + offset];
+                        if (neighbor && !neighbor.isActing) {
+                            setTimeout(() => {
+                                neighbor.targetTy = -12;
+                                neighbor.targetRz = offset * 8;
+                                setTimeout(() => {
+                                    neighbor.targetTy = 0;
+                                    neighbor.targetRz = 0;
+                                }, 320);
+                            }, 90);
+                        }
+                    });
+                });
+            });
+
+            // Ações autônomas periódicas (espiar, espreguiçar, girar, acender)
+            const triggerAutonomousBehavior = () => {
+                const idleTiles = tileStates.filter((s) => !s.isActing);
+                if (idleTiles.length > 0) {
+                    const chosen = idleTiles[Math.floor(Math.random() * idleTiles.length)];
+                    const action = Math.floor(Math.random() * 4);
+                    chosen.isActing = true;
+
+                    if (action === 0) {
+                        // Espiadinha curiosa para o lado
+                        const dir = Math.random() > 0.5 ? 1 : -1;
+                        chosen.targetRy = dir * 28;
+                        chosen.targetRz = dir * 9;
+                        chosen.targetTy = -8;
+                    } else if (action === 1) {
+                        // Pulo alegre com brilho
+                        chosen.el.classList.add("is-excited");
+                        chosen.targetTy = -18;
+                        chosen.targetScale = 1.16;
+                    } else if (action === 2) {
+                        // Espreguiçada horizontal
+                        chosen.targetScale = 1.14;
+                        chosen.targetRx = -18;
+                        chosen.targetTy = -6;
+                    } else {
+                        // Giro 3D completo
+                        chosen.targetRy = 360;
+                        chosen.targetTy = -10;
+                    }
+
+                    setTimeout(() => {
+                        chosen.targetRx = 0;
+                        chosen.targetRy = 0;
+                        chosen.targetRz = 0;
+                        chosen.targetTy = 0;
+                        chosen.targetScale = 1;
+                        chosen.el.classList.remove("is-excited");
+                        chosen.isActing = false;
+                    }, 950);
+                }
+
+                const nextDelay = 1600 + Math.random() * 2200;
+                setTimeout(triggerAutonomousBehavior, nextDelay);
+            };
+
+            setTimeout(triggerAutonomousBehavior, 1200);
+
+            // Loop de física suave (60fps) apenas quando o Hero está visível na viewport
+            let isHeroVisible = true;
+            let livingRafId = null;
+
+            const animateLivingName = (now) => {
+                livingRafId = null;
+                if (!isHeroVisible) return;
+
+                const t = now * 0.0024;
+                tileStates.forEach((s, i) => {
+                    const rect = s.el.getBoundingClientRect();
+                    const cx = rect.left + rect.width / 2;
+                    const cy = rect.top + rect.height / 2;
+                    const dx = mouseX - cx;
+                    const dy = mouseY - cy;
+                    const dist = Math.hypot(dx, dy);
+
+                    let gazeRx = 0;
+                    let gazeRy = 0;
+                    let gazePullY = 0;
+                    if (dist < 280) {
+                        const influence = 1 - dist / 280;
+                        gazeRy = Math.max(-22, Math.min(22, (dx / 180) * 20)) * influence;
+                        gazeRx = Math.max(-22, Math.min(22, (-dy / 180) * 20)) * influence;
+                        gazePullY = -8 * influence;
+                    }
+
+                    const idleFloat = Math.sin(t + i * 0.65) * 6;
+                    const idleTilt = Math.cos(t * 0.8 + i * 0.5) * 3;
+
+                    const goalRx = s.targetRx + gazeRx;
+                    const goalRy = s.targetRy + gazeRy;
+                    const goalRz = s.targetRz + idleTilt;
+                    const goalTy = s.targetTy + idleFloat + gazePullY;
+                    const goalScale = s.targetScale;
+
+                    s.rx += (goalRx - s.rx) * 0.12;
+                    s.ry += (goalRy - s.ry) * 0.12;
+                    s.rz += (goalRz - s.rz) * 0.12;
+                    s.ty += (goalTy - s.ty) * 0.14;
+                    s.scale += (goalScale - s.scale) * 0.14;
+
+                    s.el.style.transform = `translate3d(0, ${s.ty.toFixed(2)}px, 0) rotateX(${s.rx.toFixed(2)}deg) rotateY(${s.ry.toFixed(2)}deg) rotateZ(${s.rz.toFixed(2)}deg) scale(${s.scale.toFixed(3)})`;
+                });
+
+                livingRafId = requestAnimationFrame(animateLivingName);
+            };
+
+            const heroObserver = new IntersectionObserver((entries) => {
+                isHeroVisible = entries[0].isIntersecting;
+                if (isHeroVisible && livingRafId === null) {
+                    livingRafId = requestAnimationFrame(animateLivingName);
+                }
+            }, { threshold: 0.05 });
+
+            heroObserver.observe(nyemoonContainer);
+        }
+
+        // ============================================================
+        // 2. ÓRBITA CIRCULAR 3D DE STACK & DOMÍNIO (Com Temas de Cor)
+        // ============================================================
         const stackData = [
             {
                 index: "01 / 06",
+                themeClass: "cube-theme-python",
                 title: "Python & Automação",
                 desc: "Desenvolvimento de scripts inteligentes de automação, ferramentas CLI/web e rotinas de tratamento de dados com foco em produtividade e confiabilidade.",
                 tags: ["Python", "CLI", "Automação", "Testes Automatizados"]
             },
             {
                 index: "02 / 06",
+                themeClass: "cube-theme-ai",
                 title: "Inteligência Artificial & LLMs",
                 desc: "Engenharia de prompt, fine-tuning e deploy de modelos de LLMs, além de agentes inteligentes com function calling integrados a problemas reais.",
                 tags: ["LLMs", "Prompt Engineering", "Fine-Tuning", "Function Calling"]
             },
             {
                 index: "03 / 06",
+                themeClass: "cube-theme-web",
                 title: "Desenvolvimento Web & UI",
                 desc: "Interfaces modernas, responsivas e espaciais com arquitetura de componentes reutilizáveis, CSS3 avançado e foco em experiência do usuário.",
                 tags: ["JavaScript", "TypeScript", "React", "Vue", "Vite", "HTML/CSS"]
             },
             {
                 index: "04 / 06",
+                themeClass: "cube-theme-data",
                 title: "Dados & Machine Learning",
                 desc: "Manipulação, validação e análise exploratória de dados em planilhas e documentos, gerando relatórios interativos e bases tratadas.",
                 tags: ["Pandas", "NumPy", "Scikit-Learn", "Power BI"]
             },
             {
                 index: "05 / 06",
+                themeClass: "cube-theme-cloud",
                 title: "Oracle Cloud & Deploy",
                 desc: "Provisionamento, configuração e deploy contínuo de aplicações web e serviços de IA em infraestrutura na nuvem.",
                 tags: ["Oracle Cloud", "Deploy", "CI/CD", "GitHub Actions"]
             },
             {
                 index: "06 / 06",
+                themeClass: "cube-theme-ops",
                 title: "Back-end & Ferramentas",
                 desc: "Noções de Django para back-end e domínio de fluxo completo de desenvolvimento, versionamento e experimentação colaborativa.",
                 tags: ["Django", "GitHub", "VS Code", "Antigravity", "Trello", "Google Colab"]
@@ -432,7 +747,6 @@
             const total = cubeNodes.length;
             const step = 360 / total;
 
-            // Calcula o menor giro angular pelo caminho mais curto no eixo circular
             let delta = (targetIndex - activeCubeIndex) % total;
             if (delta > total / 2) delta -= total;
             if (delta < -total / 2) delta += total;
@@ -454,6 +768,8 @@
             const item = stackData[targetIndex];
             detailPanel.classList.add("is-updating");
             setTimeout(() => {
+                stackData.forEach((d) => detailPanel.classList.remove(d.themeClass));
+                detailPanel.classList.add(item.themeClass);
                 detailIndex.textContent = item.index;
                 detailTitle.textContent = item.title;
                 detailDesc.textContent = item.desc;
@@ -467,6 +783,184 @@
                 selectStackCube(Number(node.dataset.index));
             });
         });
+
+        // ============================================================
+        // 3. LIVRO POP-UP HIPER-REALISTA (Abre ao clicar + Folhear por clique/arraste)
+        // ============================================================
+        const bookStage = document.getElementById("popup-book");
+        const bookAssembly = document.getElementById("book-assembly");
+        const bookPagesArea = document.getElementById("book-pages-area");
+        const bookFrontCover = document.getElementById("book-front-cover");
+        const bookSheets = Array.from(document.querySelectorAll(".book-sheet"));
+        const bookHint = document.getElementById("book-hint");
+        let isBookOpen = false;
+        let currentBookPage = 0;
+
+        function setBookOpen(open) {
+            isBookOpen = open;
+            bookAssembly.classList.toggle("is-closed", !open);
+            bookAssembly.classList.toggle("is-open", open);
+            bookHint.textContent = open
+                ? "Clique na página direita para avançar • Esquerda para voltar • Arte para ampliar"
+                : "Clique no livro para abrir";
+            applyBookState(open ? currentBookPage : 0, true);
+        }
+
+        function applyBookState(pageIndex, animate = true) {
+            const total = bookSheets.length;
+            const nextIdx = Math.max(0, Math.min(total - 1, pageIndex));
+            currentBookPage = nextIdx;
+
+            bookSheets.forEach((sheet, i) => {
+                sheet.classList.toggle("no-transition", !animate);
+                const isTurned = isBookOpen && i < currentBookPage;
+                const isCurrent = isBookOpen && i === currentBookPage;
+                sheet.classList.toggle("is-turned", isTurned);
+                sheet.classList.toggle("is-current", isCurrent);
+
+                const angle = isTurned ? -180 : 0;
+                const zOffset = isTurned ? 2 + i * 2 : (total - i) * 2;
+                sheet.style.transform = `translateZ(${zOffset}px) rotateY(${angle}deg)`;
+                sheet.style.setProperty("--pop-open", isCurrent ? "1" : "0");
+                sheet.style.zIndex = isTurned ? String(2 + i) : String(6 - i);
+            });
+        }
+
+        applyBookState(0, false);
+
+        // Abrir ao clicar na capa fechada
+        bookFrontCover.addEventListener("click", (e) => {
+            e.stopPropagation();
+            if (!isBookOpen) setBookOpen(true);
+        });
+        bookFrontCover.addEventListener("keydown", (e) => {
+            if ((e.key === "Enter" || e.key === " ") && !isBookOpen) {
+                e.preventDefault();
+                setBookOpen(true);
+            }
+        });
+
+        // Arraste contínuo ou clique direto nas páginas (direita avança, esquerda volta/fecha)
+        let dragSheetIndex = null;
+        let dragDirection = 0;
+        let dragStartX = 0;
+        let dragWidth = 260;
+        let dragProgress = 0;
+        let didDragMove = false;
+        let downTarget = null;
+
+        bookPagesArea.addEventListener("pointerdown", (e) => {
+            if (!isBookOpen || prefersReducedMotion) return;
+            downTarget = e.target;
+            if (e.target.closest(".popup-stand")) return;
+
+            const rect = bookPagesArea.getBoundingClientRect();
+            const relX = e.clientX - rect.left;
+            const isRightHalf = relX > rect.width * 0.5;
+
+            if (isRightHalf && currentBookPage < bookSheets.length - 1) {
+                dragSheetIndex = currentBookPage;
+                dragDirection = 1;
+            } else if (!isRightHalf && currentBookPage > 0) {
+                dragSheetIndex = currentBookPage - 1;
+                dragDirection = -1;
+            } else {
+                dragSheetIndex = null;
+                dragStartX = e.clientX;
+                didDragMove = false;
+                return;
+            }
+
+            dragStartX = e.clientX;
+            dragWidth = Math.max(180, rect.width * 0.5);
+            dragProgress = dragDirection === 1 ? 0 : 1;
+            didDragMove = false;
+            bookPagesArea.setPointerCapture(e.pointerId);
+        });
+
+        bookPagesArea.addEventListener("pointermove", (e) => {
+            if (dragSheetIndex === null) return;
+            const dx = e.clientX - dragStartX;
+            if (Math.abs(dx) > 6) didDragMove = true;
+
+            const rawT = dragDirection === 1 ? -dx / dragWidth : 1 - dx / dragWidth;
+            dragProgress = Math.max(0, Math.min(1, rawT));
+
+            const activeSheet = bookSheets[dragSheetIndex];
+            const nextSheet = bookSheets[dragSheetIndex + 1];
+            const angle = -180 * dragProgress;
+            const curlZ = -2 * Math.sin(dragProgress * Math.PI);
+
+            activeSheet.classList.add("no-transition");
+            activeSheet.style.zIndex = "10";
+            activeSheet.style.transform = `translateZ(8px) rotateY(${angle.toFixed(1)}deg) rotateZ(${curlZ.toFixed(2)}deg)`;
+            activeSheet.style.setProperty("--pop-open", Math.max(0, 1 - dragProgress * 2).toFixed(3));
+
+            if (nextSheet) {
+                nextSheet.classList.add("no-transition");
+                nextSheet.style.setProperty("--pop-open", Math.max(0, (dragProgress - 0.5) * 2).toFixed(3));
+            }
+        });
+
+        const endBookDrag = (e) => {
+            if (dragSheetIndex === null) {
+                // Clique simples quando está na primeira página (lado esquerdo fecha)
+                if (isBookOpen && downTarget && !downTarget.closest(".popup-stand") && !downTarget.closest(".book-front-cover")) {
+                    const rect = bookPagesArea.getBoundingClientRect();
+                    const isRightHalf = (e.clientX - rect.left) > rect.width * 0.5;
+                    if (!isRightHalf && currentBookPage === 0) {
+                        setBookOpen(false);
+                    }
+                }
+                downTarget = null;
+                return;
+            }
+
+            const idx = dragSheetIndex;
+            dragSheetIndex = null;
+            bookSheets[idx].classList.remove("no-transition");
+            if (bookSheets[idx + 1]) bookSheets[idx + 1].classList.remove("no-transition");
+
+            if (!didDragMove) {
+                // Clique sem arraste: avança ou volta 1 página
+                applyBookState(dragDirection === 1 ? currentBookPage + 1 : currentBookPage - 1, true);
+            } else {
+                const target = dragProgress >= 0.5 ? idx + 1 : idx;
+                applyBookState(target, true);
+            }
+            downTarget = null;
+        };
+
+        bookPagesArea.addEventListener("pointerup", endBookDrag);
+        bookPagesArea.addEventListener("pointercancel", () => {
+            if (dragSheetIndex !== null) {
+                bookSheets[dragSheetIndex].classList.remove("no-transition");
+                dragSheetIndex = null;
+                applyBookState(currentBookPage, true);
+            }
+        });
+
+        // Inspeção Espacial do Livro (Leve inclinação deitada + Mouse Parallax)
+        if (!prefersReducedMotion) {
+            bookStage.addEventListener("mousemove", (e) => {
+                const rect = bookStage.getBoundingClientRect();
+                const normX = (e.clientX - rect.left) / rect.width - 0.5;
+                const normY = (e.clientY - rect.top) / rect.height - 0.5;
+                const rx = 18 - normY * 6; // Levemente deitado: 15deg .. 21deg
+                const ry = -3 + normX * 12;
+                bookAssembly.style.setProperty("--book-rx", `${rx.toFixed(2)}deg`);
+                bookAssembly.style.setProperty("--book-ry", `${ry.toFixed(2)}deg`);
+                bookAssembly.style.setProperty("--cast-x", `${(-normX * 18).toFixed(1)}px`);
+                bookAssembly.style.setProperty("--cast-skew", `${(-normX * 14).toFixed(1)}deg`);
+            });
+
+            bookStage.addEventListener("mouseleave", () => {
+                bookAssembly.style.setProperty("--book-rx", "18deg");
+                bookAssembly.style.setProperty("--book-ry", "-3deg");
+                bookAssembly.style.setProperty("--cast-x", "0px");
+                bookAssembly.style.setProperty("--cast-skew", "0deg");
+            });
+        }
 
         // Menu Mobile
         const menuToggle = document.querySelector(".menu-toggle");
@@ -521,7 +1015,6 @@
             const lerp = (a, b, t) => a + (b - a) * t;
             const smoothstep = (t) => t * t * (3 - 2 * t);
 
-            // Calcula progresso normalizado (0.0 ao entrar por baixo -> 0.5 no centro -> 1.0 ao sair pelo topo)
             const getSectionProgress = (el) => {
                 const rect = el.getBoundingClientRect();
                 const vh = window.innerHeight || 1;
@@ -539,7 +1032,7 @@
                 const deltaScroll = targetScrollY - smoothScrollY;
                 smoothScrollY = Math.abs(deltaScroll) < 0.25 ? targetScrollY : lerp(smoothScrollY, targetScrollY, 0.22);
 
-                // --- ATO 1: HERO -> SOBRE | Z-Axis Tunneling ---
+                // ATO 1: HERO -> SOBRE
                 const heroExit = smoothstep(clamp01(smoothScrollY / Math.max(320, heroSection.offsetHeight * 0.85)));
                 const heroZ = heroExit * 140;
                 const heroScale = 1 + heroExit * 0.08;
@@ -564,7 +1057,7 @@
                     sobreSection.style.opacity = clamp01(0.25 + sobreEnter * 0.75).toFixed(3);
                 }
 
-                // --- ATO 2: SOBRE -> ESPECIALIDADES | Morphing de Continuidade ---
+                // ATO 2: SOBRE -> ESPECIALIDADES
                 const espProg = getSectionProgress(espSection);
                 const guideProgress = smoothstep(clamp01((espProg - 0.12) / 0.28));
                 specularGuide.style.transform = `scaleX(${guideProgress.toFixed(3)})`;
@@ -575,7 +1068,7 @@
                     stackOrbitStage.classList.remove("is-unfolded");
                 }
 
-                // --- ATO 3: ESPECIALIDADES -> PROJETOS | Rack Focus Óptico ---
+                // ATO 3: ESPECIALIDADES -> PROJETOS
                 if (espProg >= 0.35 && espProg <= 0.65) {
                     espSection.style.transform = "";
                     espSection.style.filter = "";
@@ -589,18 +1082,15 @@
                 }
 
                 const projProg = getSectionProgress(projetosSection);
-                const projEnter = smoothstep(clamp01(projProg / 0.35));
-                const projBlur = projProg >= 0.35 && projProg <= 0.65 ? 0 : (1 - projEnter) * 4;
-                projetosStage.style.filter = projBlur > 0.08 ? `blur(${projBlur.toFixed(2)}px)` : "";
+                projetosStage.style.filter = "";
 
-                // --- ATO 4: PROJETOS -> ALÉM DA PROGRAMAÇÃO | Shear & Liquid Drift ---
+                // ATO 4: PROJETOS -> ALÉM DA PROGRAMAÇÃO
                 const criativoProg = getSectionProgress(criativoSection);
-                // Fator suave que zera na zona de repouso (0.35..0.65) sem salto brusco
                 let driftEnvelope = 0;
                 if (criativoProg < 0.35) {
-                    driftEnvelope = (criativoProg - 0.35) / 0.35; // -1 -> 0
+                    driftEnvelope = (criativoProg - 0.35) / 0.35;
                 } else if (criativoProg > 0.65) {
-                    driftEnvelope = (criativoProg - 0.65) / 0.35; // 0 -> +1
+                    driftEnvelope = (criativoProg - 0.65) / 0.35;
                 }
                 const targetSkew = Math.max(-1.5, Math.min(1.5, deltaScroll * 0.06));
                 currentSkew = lerp(currentSkew, targetSkew, 0.12);
@@ -616,7 +1106,7 @@
                     }
                 });
 
-                // --- ATO 5: ALÉM DA PROGRAMAÇÃO -> CONTATOS | Eclipse Wipe ---
+                // ATO 5: ALÉM DA PROGRAMAÇÃO -> CONTATOS
                 const maxScroll = Math.max(1, document.documentElement.scrollHeight - vh);
                 const distFromBottom = Math.max(0, maxScroll - smoothScrollY);
                 const eclipseT = smoothstep(clamp01(1 - distFromBottom / 250));
@@ -629,7 +1119,6 @@
                 }
                 ambientCanvas.classList.toggle("is-lunar-warm", eclipseT > 0.35);
 
-                // Continua apenas enquanto houver inércia ou scroll pendente (0% CPU em repouso)
                 if (Math.abs(targetScrollY - smoothScrollY) > 0.25 || Math.abs(currentSkew) > 0.02) {
                     scheduleTick();
                 }
@@ -646,7 +1135,7 @@
             scheduleTick();
         }
 
-        // Reflexo Especular Dinâmico (Cursor-Tracked Light) e Tilt 3D Interativo
+        // Reflexo Especular Dinâmico
         if (!prefersReducedMotion) {
             document.querySelectorAll(".glass-3d").forEach((panel) => {
                 panel.addEventListener("mousemove", (e) => {
@@ -656,25 +1145,11 @@
 
                     panel.style.setProperty("--mouse-x", `${x}px`);
                     panel.style.setProperty("--mouse-y", `${y}px`);
-
-                    if (panel.classList.contains("tilt-3d")) {
-                        const normX = (x / rect.width) - 0.5;
-                        const normY = (y / rect.height) - 0.5;
-                        const rotateY = normX * 8;
-                        const rotateX = -normY * 8;
-                        panel.style.transform = `perspective(1100px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
-                    }
-                });
-
-                panel.addEventListener("mouseleave", () => {
-                    if (panel.classList.contains("tilt-3d")) {
-                        panel.style.transform = "";
-                    }
                 });
             });
         }
 
-        // Carrossel CoverFlow 3D Multimodal (Clique + Arraste + Teclado)
+        // Carrossel CoverFlow 3D Multimodal
         const carousel = document.querySelector(".carousel-3d");
         const stage = document.querySelector(".carousel-stage");
         const slides = Array.from(document.querySelectorAll(".carousel-stage .projeto"));
@@ -720,7 +1195,6 @@
             });
         });
 
-        // Gestos Pointer (Arraste / Swipe)
         let pointerStartX = 0;
         let isDragging = false;
 
@@ -743,7 +1217,6 @@
             isDragging = false;
         });
 
-        // Navegação por Teclado
         carousel.addEventListener("keydown", (e) => {
             if (e.key === "ArrowLeft") {
                 e.preventDefault();
@@ -777,48 +1250,58 @@
             });
         }
 
-        // Galeria Além da Programação: Tilt suave (±3°) e Lightbox
-        const artCards = document.querySelectorAll(".art-card");
+        // Lightbox ao clicar na imagem da arte (com inert para acessibilidade)
+        const popupStands = document.querySelectorAll(".popup-stand");
         const lightbox = document.getElementById("art-lightbox");
         const lightboxImg = lightbox.querySelector(".lightbox-img");
         const lightboxTitle = document.getElementById("lightbox-title");
         const lightboxMeta = document.getElementById("lightbox-meta");
         const lightboxClose = lightbox.querySelector(".lightbox-close");
         const lightboxBackdrop = lightbox.querySelector(".lightbox-backdrop");
-
-        if (!prefersReducedMotion) {
-            artCards.forEach((card) => {
-                card.addEventListener("mousemove", (e) => {
-                    const rect = card.getBoundingClientRect();
-                    const normX = (e.clientX - rect.left) / rect.width - 0.5;
-                    const normY = (e.clientY - rect.top) / rect.height - 0.5;
-                    const rotateY = (normX * 6).toFixed(2);
-                    const rotateX = (-normY * 6).toFixed(2);
-                    card.style.transform = `perspective(900px) translateZ(14px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-                });
-
-                card.addEventListener("mouseleave", () => {
-                    card.style.transform = "";
-                });
-            });
-        }
+        let lastFocusedCutout = null;
 
         function closeLightbox() {
+            if (document.activeElement && lightbox.contains(document.activeElement)) {
+                document.activeElement.blur();
+            }
             lightbox.classList.remove("is-open");
-            lightbox.setAttribute("aria-hidden", "true");
+            lightbox.inert = true;
+            if (lastFocusedCutout) {
+                lastFocusedCutout.focus();
+                lastFocusedCutout = null;
+            }
         }
 
-        artCards.forEach((card) => {
-            card.addEventListener("click", () => {
-                const img = card.querySelector("img");
+        popupStands.forEach((stand) => {
+            const openArt = (e) => {
+                e.stopPropagation();
+                if (didDragMove) {
+                    didDragMove = false;
+                    return;
+                }
+                const face = stand.closest(".sheet-face");
+                const img = stand.querySelector("img");
                 if (!img || img.style.display === "none") return;
+                lastFocusedCutout = stand.closest(".popup-cutout") || stand;
                 lightboxImg.src = img.src;
                 lightboxImg.alt = img.alt;
-                lightboxTitle.textContent = card.dataset.title || "";
-                lightboxMeta.textContent = card.dataset.meta || "";
+                lightboxTitle.textContent = face.dataset.title || "";
+                lightboxMeta.textContent = face.dataset.meta || "";
+                lightbox.inert = false;
                 lightbox.classList.add("is-open");
-                lightbox.setAttribute("aria-hidden", "false");
-            });
+                lightboxClose.focus();
+            };
+
+            stand.addEventListener("click", openArt);
+            const cutout = stand.closest(".popup-cutout");
+            if (cutout) {
+                cutout.addEventListener("keydown", (e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        openArt(e);
+                    }
+                });
+            }
         });
 
         lightboxClose.addEventListener("click", closeLightbox);
