@@ -542,7 +542,7 @@ h1 {
     border-left: 1px solid rgba(255, 255, 255, 0.24);
     border-right: 1px solid rgba(255, 255, 255, 0.08);
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.24);
+    box-shadow: 0 16px 32px rgba(245, 247, 198, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.24);
     transition: box-shadow 0.35s var(--ease-fluid), border-color 0.35s var(--ease-fluid);
     animation: surgir 0.6s var(--ease-fluid) backwards;
 }
@@ -684,6 +684,7 @@ h1 {
 
 .sobre-texto {
     max-width: 60ch;
+    font-size: 18px;
 }
 
 .inline-highlight {
@@ -1106,7 +1107,10 @@ h1 {
     text-align: left;
     padding: 26px;
     border-radius: 24px;
-    background: rgba(12, 10, 28, 0.92);
+    background: rgba(28, 20, 66, 0.95);
+    box-shadow:
+        0 24px 54px rgba(14, 11, 34, 0.48),
+        inset 0 1px 1px rgba(254, 243, 199, 0.24);
     will-change: transform, opacity;
     transition:
         transform 0.72s var(--ease-fluid),
@@ -1117,31 +1121,33 @@ h1 {
     transform: translateZ(-220px) scale(0.75);
 }
 
-/* Tom A (Índigo Profundo + Ciano) e Tom B (Ameixa Noturna + Pêssego/Rosa) */
+/* Tons inspirados no vitral iridescente de images/jpg.png (Azul Celeste, Lavanda, Rosa e Dourado Pérola) */
 .card-tone-a {
-    background: linear-gradient(155deg, rgba(22, 42, 102, 0.92), rgba(11, 9, 26, 0.96));
+    background: linear-gradient(145deg, rgba(35, 92, 158, 0.94), rgba(68, 56, 142, 0.95) 52%, rgba(26, 20, 64, 0.97));
+    border-color: rgba(186, 230, 253, 0.34);
 }
 
 .card-tone-a .projeto-badge {
-    background: #38bdf8;
-    color: #070514;
+    background: linear-gradient(135deg, #bae6fd, #c4b5fd);
+    color: #161038;
 }
 
 .card-tone-a h6 {
-    color: #7dd3fc;
+    color: #bae6fd;
 }
 
 .card-tone-b {
-    background: linear-gradient(155deg, rgba(88, 18, 50, 0.90), rgba(16, 9, 28, 0.96));
+    background: linear-gradient(145deg, rgba(132, 62, 128, 0.94), rgba(84, 58, 146, 0.95) 52%, rgba(34, 18, 64, 0.97));
+    border-color: rgba(249, 168, 212, 0.34);
 }
 
 .card-tone-b .projeto-badge {
-    background: #fb923c;
-    color: #070514;
+    background: linear-gradient(135deg, #fbcfe8, #fde68a);
+    color: #1a1036;
 }
 
 .card-tone-b h6 {
-    color: #fda4af;
+    color: #fbcfe8;
 }
 
 .projeto.is-active {
@@ -1276,7 +1282,7 @@ h1 {
 
 .carousel-dots .dot.is-active {
     width: 26px;
-    background: var(--accent-cyan);
+    background: linear-gradient(90deg, #7dd3fc, #f9a8d4);
 }
 
 @media (max-width: 720px) {
@@ -1869,6 +1875,7 @@ h1 {
 
 .criativo-manifesto {
     margin-top: 12px;
+    font-size: 16px;
 }
 
 .hobby-pills {
