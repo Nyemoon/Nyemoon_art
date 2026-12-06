@@ -49,7 +49,7 @@ body::before {
     inset: 0;
     z-index: -2;
     pointer-events: none;
-    background-image: linear-gradient(rgba(13, 4, 67, 0.62), rgba(6, 1, 42, 0.88)), url("../images/jpg.png");
+    background-image: linear-gradient(rgba(13, 4, 67, 0.62), rgba(6, 1, 42, 0.88)), url("../images/jpg.webp");
     background-size: cover;
     background-position: center;
     transform: translateZ(0);
