@@ -29,7 +29,7 @@ html {
 
 body {
     background-color: var(--bg-base);
-    background-image: linear-gradient(rgba(13, 4, 67, 0.62), rgba(6, 1, 42, 0.88)), url("/images/jpg.png");
+    background-image: linear-gradient(rgba(13, 4, 67, 0.62), rgba(6, 1, 42, 0.88)), url("../images/jpg.png");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -1908,7 +1908,7 @@ h1 {
     overflow: hidden;
     background:
         linear-gradient(145deg, rgba(131, 24, 67, 0.55), rgba(251, 146, 60, 0.28) 55%, rgba(14, 11, 34, 0.92)),
-        url("/images/fundo_nye.jpeg") center / cover no-repeat;
+        url("../images/fundo_nye.jpeg") center / cover no-repeat;
     border-top: 1px solid rgba(251, 146, 60, 0.42);
     border-left: 1px solid rgba(244, 114, 182, 0.35);
     border-right: 1px solid var(--border-subtle);
