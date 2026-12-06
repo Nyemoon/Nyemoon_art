@@ -33,7 +33,7 @@
 | **Especialidades (`#especialidades`)** | Órbita circular 3D com 6 cubos interativos (**Python & Automação**, **IA & LLMs**, **Web & UI**, **Dados & ML**, **Cloud**, **Dev & Ops**) sincronizados com o painel de detalhes. |
 | **Projetos (`#projetos`)** | Carrossel 3D com navegação por botões, indicadores, arraste e teclado, com paleta inspirada no vitral de fundo (`images/jpg.png`). |
 | **Além da Programação (`#alem-do-codigo`)** | **Nyemoon Artbook**: livro 3D interativo (abertura por clique, folheamento por clique ou arraste, áudio opcional) com ilustrações autorais e *lightbox* para ampliação. |
-| **Contatos (`#contatos`)** | *Dock* flutuante com acesso rápido para Instagram, GitHub, LinkedIn e E-mail. |
+| **Contatos (`#contatos`)** | *Dock* flutuante com acesso rápido para Instagram, GitHub e LinkedIn. |
 
 ---
 
