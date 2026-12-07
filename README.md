@@ -44,7 +44,7 @@
 3. **[Kanay Oware — Jogo Interativo de Mancala](https://github.com/Nyemoon/Kanay_Oware)** — Aplicação web em React 18, Vite e CSS3 com as variantes Kalah e Oware.
 4. **Shinigami de Memória** — Monitor passivo de RAM e swap para Arch Linux (`psutil`, `matplotlib`, `systemd`) com alertas e gráficos via Discord Webhook.
 5. **[masterpiece — Telemetria Musical](https://github.com/Nyemoon/music)** — Pipeline multiusuário com Django, PostgreSQL, Grafana, Caddy (SSO) e Docker integrando ListenBrainz/Last.fm e Deezer API.
-6. **vm-lab — Laboratório KVM & Ansible** — Infraestrutura local reproduzível no Arch Linux com KVM/QEMU, `libvirt`, `cloud-init`, Ansible e Bash.
+6. **Broly — Laboratório KVM & Ansible** — Infraestrutura local reproduzível no Arch Linux com KVM/QEMU, `libvirt`, `cloud-init`, Ansible e Bash.
 
 ---
 
