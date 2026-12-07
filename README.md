@@ -33,7 +33,7 @@
 | **Especialidades (`#especialidades`)** | Órbita circular 3D com 6 cubos interativos (**Python & Automação**, **IA & LLMs**, **Web & UI**, **Dados & ML**, **Cloud**, **Dev & Ops**) sincronizados com o painel de detalhes. |
 | **Projetos (`#projetos`)** | Carrossel 3D com navegação por botões, indicadores, arraste e teclado, com paleta inspirada no vitral de fundo (`images/jpg.png`). |
 | **Além da Programação (`#alem-do-codigo`)** | **Nyemoon Artbook**: livro 3D interativo (abertura por clique, folheamento por clique ou arraste, áudio opcional) com ilustrações autorais e *lightbox* para ampliação. |
-| **Contatos (`#contatos`)** | *Dock* flutuante com acesso rápido para Instagram, GitHub e LinkedIn. |
+| **Contatos (`#contatos`)** | *Dock* flutuante com acesso rápido para GitHub, LinkedIn e E-mail. |
 
 ---
 
@@ -105,4 +105,4 @@ Este projeto está sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE)
 
 - **GitHub**: [@Nyemoon](https://github.com/Nyemoon)
 - **LinkedIn**: [Ketlyn Barbosa Lima](https://www.linkedin.com/in/ketlynbarbosalima/)
-- **Instagram**: [@_ketlyn17_lyn](https://www.instagram.com/_ketlyn17_lyn?knvt=bjR3eWUzenM4NGJi)
+- **E-mail**: [klynyemoon@gmail.com](mailto:klynyemoon@gmail.com)
